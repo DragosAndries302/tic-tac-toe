@@ -1,10 +1,15 @@
-const mysteryNumber=Math.floor(Math.random() * 10);
-console.log("Hello World");
-for (let i = 1; i <= 12; i++) {
-  console.log(i*100);
-  console.log("Silence Hakan");
+const gameBoard = document.querySelector("#gameboard")
+const infoDisplay = document.querySelector("#info")
+const startCells = ["", "", "", "", "", "", "", "", ""]
+
+infoDisplay.textContent = "Circle goes first"
+
+function createBoard() {
+  startCells.forEach((cell, index) => {
+    const cellElement = document.createElement("div")
+    cellElement.classList.add("square")
+    gameBoard.append(cellElement)
+  })
 }
-if (mysteryNumber===5) {
-  console.log("I said shut up Hakan");}
-else {console.log("You lose");}
-    
+
+createBoard()
