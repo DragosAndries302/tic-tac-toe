@@ -9,19 +9,19 @@ body {
 }
 
 #gameboard {
-  width: 450px;
-  height: 450px;
-  background-color: black;
+  width: 87vmin;
+  height: 87vmin;
+  background-color: midnightblue;
   display: flex;
   flex-wrap: wrap;
-  border: solid 2px black;
+  border: solid 5px midnightblue;
 }
 
 .square {
-  width: 150px;
-  height: 150px;
-  background-color: whitesmoke;
-  border: solid 2px black;
+  width: 29vmin;
+  height: 29vmin;
+  background-color: aliceblue;
+  border: solid 5px midnightblue;
   box-sizing: border-box;
   display: flex;
   justify-content: center;
@@ -29,16 +29,16 @@ body {
 }
 
 .circle {
-  height: 110px;
-  width: 110px;
+  height: 22vmin;
+  width: 22vmin;
   border-radius: 50%;
-  border: 18px solid royalblue;
+  border: 4vmin solid royalblue;
   box-sizing: border-box;
 }
 
 .cross {
-  height: 120px;
-  width: 120px;
+  height: 24vmin;
+  width: 24vmin;
   position: relative;
   transform: rotate(45deg);
 }
@@ -51,14 +51,14 @@ body {
 
 .cross:before {
   left: 50%;
-  width: 18%;
+  width: 24%;
   height: 100%;
-  margin-left: -9%;
+  margin-left: -12%;
 }
 
 .cross:after {
   top: 50%;
-  height: 18%;
+  height: 24%;
   width: 100%;
-  margin-top: -9%;
+  margin-top: -12%;
 }
