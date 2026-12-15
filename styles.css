@@ -14,21 +14,21 @@ body {
   background-color: black;
   display: flex;
   flex-wrap: wrap;
-  border: solid 1px black; 
+  border: solid 1px black;
 }
 
 .square {
- width: 100px;
- height: 100px;
- background-color: white;
- border: solid 2px black;
- box-sizing: border-box; 
- display: flex;
- justify-content: center;
- align-items: center;
+  width: 100px;
+  height: 100px;
+  background-color: white;
+  border: solid 2px black;
+  box-sizing: border-box;
+  display: flex;
+  justify-content: center;
+  align-items: center;
 }
 
-.cirlce {
+.circle {
   height: 90px;
   width: 90px;
   border-radius: 50%;
@@ -40,10 +40,11 @@ body {
   height: 90px;
   width: 90px;
   position: relative;
+  transform: rotate(45deg);
 }
 
 .cross:before, .cross:after {
-  content "";
+  content: "";
   position: absolute;
   background-color: red;
 }
@@ -52,5 +53,12 @@ body {
   left: 50%;
   width: 30%;
   height: 100%;
-  
+  margin-left: -15%;
+}
+
+.cross:after {
+  top: 50%;
+  height: 30%;
+  width: 100%;
+  margin-top: -15%;
 }
