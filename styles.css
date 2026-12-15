@@ -9,8 +9,8 @@ body {
 }
 
 #gameboard {
-  width: 87vmin;
-  height: 87vmin;
+  width: 88vmin;
+  height: 88vmin;
   background-color: midnightblue;
   display: flex;
   flex-wrap: wrap;
@@ -18,8 +18,8 @@ body {
 }
 
 .square {
-  width: 29vmin;
-  height: 29vmin;
+  width: 22vmin;
+  height: 22vmin;
   background-color: aliceblue;
   border: solid 5px midnightblue;
   box-sizing: border-box;
@@ -29,16 +29,16 @@ body {
 }
 
 .circle {
-  height: 22vmin;
-  width: 22vmin;
+  height: 16vmin;
+  width: 16vmin;
   border-radius: 50%;
-  border: 4vmin solid royalblue;
+  border: 3vmin solid royalblue;
   box-sizing: border-box;
 }
 
 .cross {
-  height: 24vmin;
-  width: 24vmin;
+  height: 18vmin;
+  width: 18vmin;
   position: relative;
   transform: rotate(45deg);
 }
